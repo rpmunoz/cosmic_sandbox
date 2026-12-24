@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node / Frontend
+node_modules/
+src/**/frontend/dist/
+*.tsbuildinfo
+
+# Large astronomical datasets & generated tile pyramids
+data
+data/color_composite/
+data/tiles/
+.DS_Store

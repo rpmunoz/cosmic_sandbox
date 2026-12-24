@@ -1,0 +1,10 @@
+{
+  "name": "Órbita Científica — Sky Viewer",
+  "short_name": "Sky Viewer",
+  "description": "Interactive gigapixel astronomical image explorer powered by NASA Roman Space Telescope imagery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070e",
+  "theme_color": "#05070e",
+  "orientation": "any"
+}
